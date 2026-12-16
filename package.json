@@ -1,0 +1,15 @@
+{
+  "name": "amper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CSE304 HCI project. The app itself needs no build step; these scripts are only for testing.",
+  "scripts": {
+    "start": "node tests/server.js",
+    "test": "playwright test flows",
+    "screenshots": "playwright test screenshots",
+    "contrast": "node tests/contrast.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1"
+  }
+}
